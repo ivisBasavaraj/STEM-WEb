@@ -1,5 +1,5 @@
 import React from 'react';
-import productImg from '../assets/product.jpg';
+import productImg from '../assets/intermediate.webp';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay } from 'swiper/modules';
 import 'swiper/css';
@@ -30,7 +30,7 @@ const Program = () => {
       id: 1,
       title: 'Robotics Labs',
       description: 'Hands-on robotics kits, humanoid robots, and AI-based robotics education. Students explore real-world robotics systems through interactive learning.',
-      images: [img1, img2, img3],
+      images: [img1, img2],
       delay: 2000
     },
     {
@@ -44,7 +44,7 @@ const Program = () => {
       id: 3,
       title: 'Drone Technology Labs',
       description: 'Students learn drone mechanics, piloting, and coding in an exciting hands-on environment. Prepare future drone engineers with real-world flight experience.',
-      images: [img7, img8, img9],
+      images: [img8, img9],
       delay: 2000
     },
     {
@@ -58,7 +58,7 @@ const Program = () => {
       id: 5,
       title: '3D Printing & CAD Labs',
       description: 'From design to production, students explore creativity through 3D modeling and printing. Learn CAD software and experience the full prototyping process.',
-      images: [img13, img14, img15],
+      images: [img14, img15],
       delay: 2000
     },
     {

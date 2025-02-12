@@ -3,7 +3,7 @@ import roboticsImg from '../assets/robotics.jpg';
 import iotImg from '../assets/iot.jpg';
 import droneImg from '../assets/P31.jpg';
 import arvrImg from '../assets/6.png';
-import printingImg from '../assets/P51.jpg';
+import printingImg from '../assets/P52.jpg';
 import codingImg from '../assets/coding.jpg';
 
 const OurPrograms = ({bgColor, hoverColor}) => {
