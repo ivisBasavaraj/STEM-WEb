@@ -1,0 +1,1 @@
+export const ABOUT_US_DESCRIPTION = "At STEM RoboAI, we revolutionize education by integrating cutting-edge technology with hands-on innovation. Our programs in Robotics, AI, IoT, Drone Technology, AR, VR, and 3D Printing inspire creativity and critical thinking in K-12 students.";

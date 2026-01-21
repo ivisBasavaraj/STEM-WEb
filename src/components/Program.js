@@ -1,28 +1,25 @@
 import React from 'react';
-import productImg from '../assets/intermediate.webp';
+import productImg from '../assets/5to7.jpg';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Autoplay } from 'swiper/modules';
 import 'swiper/css';
 import 'swiper/css/autoplay';
 import OurPrograms from './OurPrograms';
-import img1 from '../assets/P11.jpg';
-import img2 from '../assets/2.jpg';
-import img3 from '../assets/3.jpg';
-import img4 from '../assets/P21.jpg';
-import img5 from '../assets/P22.jpg';
-import img6 from '../assets/P23.jpg';
-import img7 from '../assets/5.jpg';
-import img8 from '../assets/P31.jpg';
-import img9 from '../assets/P32.jpg';
-import img10 from '../assets/P41.jpg';
-import img11 from '../assets/7.jpg';
-import img12 from '../assets/P43.jpg';
-import img13 from '../assets/P51.jpg';
-import img14 from '../assets/P52.jpg';
-import img15 from '../assets/P53.jpg';
-import img16 from '../assets/P61.jpg';
-import img17 from '../assets/P62.jpg';
-import img18 from '../assets/P63.jpg';
+import roboticsImg from '../assets/robotics.jpg';
+import roboticsImg2 from '../assets/P11.jpg';
+import iotImg from '../assets/iot.jpg';
+import iotImg2 from '../assets/P21.jpg';
+import iotImg3 from '../assets/P22.jpg';
+import droneImg from '../assets/P31.jpg';
+import droneImg2 from '../assets/P32.jpg';
+import arvrImg from '../assets/P41.jpg';
+import arvrImg2 from '../assets/P43.jpg';
+import arvrImg3 from '../assets/16.png';
+import printingImg from '../assets/3dprinting.jpg';
+import printingImg2 from '../assets/P52.jpg';
+import mechanicalImg from '../assets/P61.jpg';
+import mechanicalImg2 from '../assets/P62.jpg';
+import mechanicalImg3 from '../assets/P63.jpg';
 
 const Program = () => {
   const content = [
@@ -30,42 +27,42 @@ const Program = () => {
       id: 1,
       title: 'Robotics Labs',
       description: 'Hands-on robotics kits, humanoid robots, and AI-based robotics education. Students explore real-world robotics systems through interactive learning.',
-      images: [img1, img2],
+      images: [roboticsImg, roboticsImg2],
       delay: 2000
     },
     {
       id: 2,
       title: 'IoT Labs',
       description: 'Equip students to explore smart technology and connected devices. They learn how sensors and networks enable cutting-edge innovations in various industries.',
-      images: [img4, img5, img6],
+      images: [iotImg, iotImg2, iotImg3],
       delay: 2500
     },
     {
       id: 3,
       title: 'Drone Technology Labs',
       description: 'Students learn drone mechanics, piloting, and coding in an exciting hands-on environment. Prepare future drone engineers with real-world flight experience.',
-      images: [img8, img9],
+      images: [droneImg, droneImg2],
       delay: 2000
     },
     {
       id: 4,
       title: 'AR / VR Labs',
       description: 'Augmented and virtual reality-based learning modules offer immersive education. Students engage in interactive simulations to enhance their understanding of complex concepts.',
-      images: [img10, img11, img12],
+      images: [arvrImg, arvrImg2, arvrImg3],
       delay: 2500
     },
     {
       id: 5,
       title: '3D Printing & CAD Labs',
       description: 'From design to production, students explore creativity through 3D modeling and printing. Learn CAD software and experience the full prototyping process.',
-      images: [img14, img15],
+      images: [printingImg, printingImg2],
       delay: 2000
     },
     {
       id: 6,
       title: 'Mechanical, Electronics & Electrical Labs',
       description: 'Practical learning for aspiring engineers with hands-on experience in mechanics, electronics, and electrical systems. Students build real-world problem-solving skills.',
-      images: [img16, img17, img18],
+      images: [mechanicalImg, mechanicalImg2, mechanicalImg3],
       delay: 2500
     }
   ];

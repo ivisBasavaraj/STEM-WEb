@@ -5,7 +5,6 @@ import { createBrowserRouter, Outlet, RouterProvider, useLocation } from 'react-
 import Body from './components/Body.js';
 import About from './components/About.js';
 import Program from './components/Program.js';
-import Impact from './components/Impact.js';
 import Careers from './components/Careers.js';
 import Contact from './components/Contact.js';
 import Footer from './components/Footer.js';
@@ -18,9 +17,11 @@ const AppLayout = () => {
     }, [location.pathname]);
 
     return (
-        <div className='my-16'>
+        <div className="min-h-screen bg-gradient-to-b from-slate-50 via-white to-slate-100 text-slate-900">
             <Header />
-            <Outlet />
+            <main className="pt-24 pb-16">
+                <Outlet />
+            </main>
             <Footer />
         </div>
     );
@@ -42,10 +43,6 @@ const appRouter = createBrowserRouter([
             {
                 path: "/program",
                 element: <Program />
-            },
-            {
-                path: "/impact",
-                element: <Impact />
             },
             {
                 path: "/careers",

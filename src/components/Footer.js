@@ -9,6 +9,7 @@ import {
   FaMapMarkerAlt,
 } from "react-icons/fa";
 import logo from '../assets/logo_white_bg.png';
+import { ABOUT_US_DESCRIPTION } from "../Constants.js";
 
 const Footer = () => {
   return (
@@ -26,7 +27,7 @@ const Footer = () => {
             <h1 className="ml-4 text-xl font-bold font-ubuntu">STEM RoboAI</h1>
           </div>
           <p className="mt-4 text-sm font-poppins font-light leading-relaxed">
-          At STEM RoboAI, we revolutionize education by integrating cutting-edge technology with hands-on innovation. Our programs in Robotics, AI, IoT, Drone Technology, AR, VR, and 3D Printing inspire creativity and critical thinking in K-12 students.
+            {ABOUT_US_DESCRIPTION}
           </p>
         </div>
 
@@ -38,7 +39,7 @@ const Footer = () => {
             <div className="flex items-center gap-4">
               <FaPhoneAlt className="text-white text-xl" />
               <span className="font-poppins font-light text-sm tracking-wide">
-                +91 - 9663131857
+                +91 99005 06684
               </span>
             </div>
             <div className="flex items-center gap-4">
@@ -59,7 +60,7 @@ const Footer = () => {
               href=""
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-blue-600 text-white p-2 rounded-full"
+              className="bg-blue-600 hover:bg-blue-700 text-white p-2 rounded-full"
             >
               <FaFacebookF />
             </a>
@@ -67,7 +68,7 @@ const Footer = () => {
               href=""
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-pink-500 text-white p-2 rounded-full"
+              className="bg-pink-500 hover:bg-pink-600 text-white p-2 rounded-full"
             >
               <FaInstagram />
             </a>
@@ -75,7 +76,7 @@ const Footer = () => {
               href=""
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-blue-700 text-white p-2 rounded-full"
+              className="bg-blue-700 hover:bg-blue-800 text-white p-2 rounded-full"
             >
               <FaLinkedinIn />
             </a>
@@ -83,7 +84,7 @@ const Footer = () => {
               href=""
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-red-600 text-white p-2 rounded-full"
+              className="bg-red-600 hover:bg-red-700 text-white p-2 rounded-full"
             >
               <FaYoutube />
             </a>

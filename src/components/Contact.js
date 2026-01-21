@@ -74,7 +74,7 @@ const Contact = () => {
                         <div className="text-center flex flex-col justify-center items-center mx-auto space-y-2">
                             <FaPhone className="text-3xl text-blue-400 rotate-90" />
                             <h3 className="text-lg font-semibold">Phone</h3>
-                            <p className="text-sm">+91 - 9663131857</p>
+                            <p className="text-sm">+91 99005 06684</p>
                             {/* <p className="text-sm mt-0">+91 - 9036041555</p> */}
                         </div>
                     </div>

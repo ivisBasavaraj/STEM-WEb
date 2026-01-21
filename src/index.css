@@ -9,6 +9,17 @@ body,
   height: 100%;
 }
 
+body {
+  @apply bg-slate-50 text-slate-900 antialiased;
+  background: linear-gradient(180deg, #f8fbff 0%, #ffffff 55%, #f1f5f9 100%);
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background-color: #1e293b;
+  color: #f8fafc;
+}
+
 ::-webkit-scrollbar {
   width: 8px;
 }

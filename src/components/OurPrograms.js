@@ -1,10 +1,11 @@
 import React from 'react';
-import roboticsImg from '../assets/robotics.jpg';
-import iotImg from '../assets/iot.jpg';
-import droneImg from '../assets/P31.jpg';
-import arvrImg from '../assets/6.png';
-import printingImg from '../assets/P52.jpg';
-import codingImg from '../assets/coding.jpg';
+// Using relevant Google images for each program
+const roboticsImg = 'https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=400&fit=crop';
+const iotImg = 'https://i.pinimg.com/736x/04/61/84/046184d2acfc1a3d3ebce5905ad4e2c8.jpg';
+const droneImg = 'https://images.unsplash.com/photo-1473968512647-3e447244af8f?w=400&h=400&fit=crop';
+const arvrImg = 'https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=400&h=400&fit=crop';
+const printingImg = 'https://i.pinimg.com/1200x/16/2c/c2/162cc2df6ec7bba328658285d0dbf30d.jpg';
+const codingImg = 'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=400&fit=crop';
 
 const OurPrograms = ({bgColor, hoverColor}) => {
     const data = [

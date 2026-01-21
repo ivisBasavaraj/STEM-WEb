@@ -1,122 +1,68 @@
-import React, { useEffect, useState } from 'react'
+import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import logo from '../assets/logo_white_bg.png';
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
-  const [windowWidth, setWindowWidth] = useState(window.innerWidth);
 
-  const handleResize = () => {
-    setWindowWidth(window.innerWidth);
-  };
-
-  useEffect(() => {
-    window.addEventListener('resize', handleResize);
-
-    return () => window.removeEventListener('resize', handleResize);
-  }, []);
+  const navLinkClass = (isActive) =>
+    `block px-4 py-2 text-sm font-semibold rounded-full transition-all duration-200 ${
+      isActive
+        ? 'bg-slate-900 text-white shadow-md md:bg-transparent md:text-slate-900 md:shadow-none md:border-b-2 md:border-slate-900'
+        : 'text-slate-600 hover:text-slate-900 hover:bg-white/70 md:hover:bg-transparent'
+    }`;
 
   return (
-    <>
-      {
-        windowWidth >= 1024 ? (
-          <nav className="bg-white border-gray-200 dark:bg-gray-900 fixed top-0 left-0 z-50 w-full">
-            <div className="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
-              <a href="/" className="flex items-center space-x-3 rtl:space-x-reverse">
-                <img src={logo} className="h-14" alt="Logo" />
-              </a>
-              <div className="hidden w-full md:block md:w-auto">
-                <ul className="font-medium flex flex-col p-4 md:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0 md:border-0 md:bg-white dark:bg-gray-800 md:dark:bg-gray-900 dark:border-gray-700">
-                  <li className="mb-2 md:mb-0">
-                    <NavLink to="/" style={({ isActive }) => ({ color: isActive ? "#ff7722" : "black" })} className="block font-bold py-2 px-3 dark:text-white md:dark:text-white">
-                      Home
-                    </NavLink>
-                  </li>
-                  <li className="mb-2 md:mb-0">
-                    <NavLink to="/about" style={({ isActive }) => ({ color: isActive ? "#ff7722" : "black" })} className="block font-bold py-2 px-3 dark:text-white md:dark:text-white">
-                      About
-                    </NavLink>
-                  </li>
-                  <li className="mb-2 md:mb-0">
-                    <NavLink to="/program" style={({ isActive }) => ({ color: isActive ? "#ff7722" : "black" })} className="block font-bold py-2 px-3 dark:text-white md:dark:text-white">
-                      Products and Services
-                    </NavLink>
-                  </li>
-                  <li className="mb-2 md:mb-0">
-                    <NavLink to="/impact" style={({ isActive }) => ({ color: isActive ? "#ff7722" : "black" })} className="block font-bold py-2 px-3 dark:text-white md:dark:text-white">
-                      News and Events
-                    </NavLink>
-                  </li>
-                  <li className="mb-2 md:mb-0">
-                    <NavLink to="/careers" style={({ isActive }) => ({ color: isActive ? "#ff7722" : "black" })} className="block font-bold py-2 px-3 dark:text-white md:dark:text-white">
-                      Careers
-                    </NavLink>
-                  </li>
-                  <li className="mb-2 md:mb-0">
-                    <NavLink to="/contact" style={({ isActive }) => ({ color: isActive ? "#ff7722" : "black" })} className="block font-bold py-2 px-3 dark:text-white md:dark:text-white">
-                      Contact
-                    </NavLink>
-                  </li>
-                </ul>
-              </div>
-            </div>
-          </nav>
-        ) : (
-          <nav className="bg-white border-gray-200 dark:bg-gray-900 fixed top-0 left-0 z-50 w-full">
-            <div className="max-w-screen-2xl flex flex-wrap items-center justify-between mx-auto p-4">
-
-              <a href="/" className="flex items-center space-x-3 rtl:space-x-reverse">
-                <img src={logo} className="h-12" alt="Logo" />
-              </a>
-
-              <button onClick={() => setIsOpen(!isOpen)} type="button" className="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg 1200px:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200 dark:text-gray-400 dark:hover:bg-gray-700 dark:focus:ring-gray-600">
-                <span className="sr-only">Open main menu</span>
-                <svg className="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
-                  <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M1 1h15M1 7h15M1 13h15" />
-                </svg>
-              </button>
-
-              <div className={`lg:flex w-full ${isOpen ? 'block' : 'hidden'} lg:block`}>
-                <ul className={`font-medium flex flex-col lg:flex-row p-4 lg:p-0 mt-4 border border-gray-100 rounded-lg bg-gray-50 lg:space-x-8 rtl:space-x-reverse lg:mt-0 lg:border-0 lg:bg-white dark:bg-gray-800 lg:dark:bg-gray-900 dark:border-gray-700`}>
-                  <li className='mb-2 lg:mb-0'>
-                    <NavLink to="/" onClick={() => setIsOpen(false)} style={({ isActive }) => ({ color: isActive ? "white" : "black", backgroundColor: isActive ? "#ff7722" : "rgb(249 250 251)" })} className="block py-2 px-3 rounded lg:border-0 lg:p-0">
-                      Home
-                    </NavLink>
-                  </li>
-                  <li className="mb-2 lg:mb-0">
-                    <NavLink to="/about" onClick={() => setIsOpen(false)} style={({ isActive }) => ({ color: isActive ? "white" : "black", backgroundColor: isActive ? "#ff7722" : "rgb(249 250 251)" })} className="block py-2 px-3 rounded lg:border-0 lg:p-0">
-                      About
-                    </NavLink>
-                  </li>
-                  <li className="mb-2 lg:mb-0">
-                    <NavLink to="/program" onClick={() => setIsOpen(false)} style={({ isActive }) => ({ color: isActive ? "white" : "black", backgroundColor: isActive ? "#ff7722" : "rgb(249 250 251)" })} className="block py-2 px-3 rounded lg:border-0 lg:p-0">
-                      Products and Services
-                    </NavLink>
-                  </li>
-                  <li className="mb-2 lg:mb-0">
-                    <NavLink to="/impact" onClick={() => setIsOpen(false)} style={({ isActive }) => ({ color: isActive ? "white" : "black", backgroundColor: isActive ? "#ff7722" : "rgb(249 250 251)" })} className="block py-2 px-3 rounded lg:border-0 lg:p-0">
-                      News and Events
-                    </NavLink>
-                  </li>
-                  <li className="mb-2 lg:mb-0">
-                    <NavLink to="/careers" onClick={() => setIsOpen(false)} style={({ isActive }) => ({ color: isActive ? "white" : "black", backgroundColor: isActive ? "#ff7722" : "rgb(249 250 251)" })} className="block py-2 px-3 rounded lg:border-0 lg:p-0">
-                      Careers
-                    </NavLink>
-                  </li>
-                  <li className="mb-2 lg:mb-0">
-                    <NavLink to="/contact" onClick={() => setIsOpen(false)} style={({ isActive }) => ({ color: isActive ? "white" : "black", backgroundColor: isActive ? "#ff7722" : "rgb(249 250 251)" })} className="block py-2 px-3 rounded lg:border-0 lg:p-0">
-                      Contact
-                    </NavLink>
-                  </li>
-                </ul>
-              </div>
-
-            </div>
-          </nav>
-        )
-      }
-    </>
-  )
-}
+    <nav className="fixed top-0 left-0 z-50 w-full border-b border-slate-200/60 bg-white/80 backdrop-blur-xl shadow-[0_10px_30px_rgba(15,23,42,0.08)] transition-all duration-300">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+        <NavLink to="/" className="flex items-center gap-3">
+          <img src={logo} className="h-14 w-14 rounded-2xl bg-white/70 p-2 shadow-inner" alt="Logo" />
+          <span className="text-lg font-bold tracking-tight text-slate-900">STEM RoboAI</span>
+        </NavLink>
+        <button
+          onClick={() => setIsOpen(!isOpen)}
+          type="button"
+          className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-200 bg-white/80 text-slate-600 shadow-sm transition-all duration-200 hover:border-slate-300 hover:text-slate-900 focus:outline-none focus:ring-2 focus:ring-slate-300 md:hidden"
+          aria-controls="navbar-default"
+          aria-expanded={isOpen}
+        >
+          <span className="sr-only">Open main menu</span>
+          <svg className="h-5 w-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 17 14">
+            <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M1 1h15M1 7h15M1 13h15" />
+          </svg>
+        </button>
+        <div className={`${isOpen ? 'block' : 'hidden'} w-full md:flex md:w-auto`} id="navbar-default">
+          <ul className="mt-6 flex flex-col gap-2 rounded-2xl border border-slate-200 bg-white/90 p-4 font-medium shadow-xl md:mt-0 md:flex-row md:items-center md:gap-6 md:border-0 md:bg-transparent md:p-0 md:shadow-none">
+            <li>
+              <NavLink to="/" className={({ isActive }) => navLinkClass(isActive)} end>
+                Home
+              </NavLink>
+            </li>
+            <li>
+              <NavLink to="/about" className={({ isActive }) => navLinkClass(isActive)}>
+                About
+              </NavLink>
+            </li>
+            <li>
+              <NavLink to="/program" className={({ isActive }) => navLinkClass(isActive)}>
+                Products and Services
+              </NavLink>
+            </li>
+            <li>
+              <NavLink to="/careers" className={({ isActive }) => navLinkClass(isActive)}>
+                Careers
+              </NavLink>
+            </li>
+            <li>
+              <NavLink to="/contact" className={({ isActive }) => navLinkClass(isActive)}>
+                Contact
+              </NavLink>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  );
+};
 
 export default Header;
